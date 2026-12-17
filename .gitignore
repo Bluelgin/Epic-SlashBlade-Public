@@ -1,0 +1,15 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+__pycache__/
+*.py[cod]
+
+# Local IDE and Forge test state
+.vscode/
+run-data/
+crash-reports/
+
+# Keep generated reports and media outside the working tree
+.dev-evidence/

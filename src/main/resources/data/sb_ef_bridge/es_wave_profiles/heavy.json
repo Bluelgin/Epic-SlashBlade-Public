@@ -1,0 +1,13 @@
+{
+  "material": "sb_ef_bridge:heavy",
+  "curvature": 0.6,
+  "thickness": 0.2,
+  "width_scale": 1.5,
+  "speed_scale": 0.8,
+  "lifetime_scale": 1,
+  "minimum_pierce": 1,
+  "pressure_scale": 1.6,
+  "enhanced_guard": true,
+  "reflect": true,
+  "clash": true
+}

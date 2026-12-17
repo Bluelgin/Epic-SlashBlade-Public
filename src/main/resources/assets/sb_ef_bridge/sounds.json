@@ -1,0 +1,60 @@
+{
+  "basic.contact_light": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:basic/contact_light",
+        "volume": 0.75
+      }
+    ]
+  },
+  "basic.contact_finish": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:basic/contact_finish",
+        "volume": 0.9
+      }
+    ]
+  },
+  "skill_points.gain": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:skill_points/gain"
+      }
+    ]
+  },
+  "skill_points.full": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:skill_points/full"
+      }
+    ]
+  },
+  "skill_points.spend": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:skill_points/spend"
+      }
+    ]
+  },
+  "skill_points.stage": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:skill_points/stage"
+      }
+    ]
+  },
+  "skill_points.denied": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:skill_points/denied"
+      }
+    ]
+  },
+  "skill_points.release_reserved": {
+    "sounds": [
+      {
+        "name": "sb_ef_bridge:skill_points/release_reserved"
+      }
+    ]
+  }
+}

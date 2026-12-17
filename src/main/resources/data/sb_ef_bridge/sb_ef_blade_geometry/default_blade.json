@@ -1,0 +1,32 @@
+{
+  "selector": {
+    "model": "slashblade:model/blade.obj"
+  },
+  "priority": 10,
+  "collider": {
+    "number": 5,
+    "size": [
+      0.26,
+      0.26,
+      1.3396
+    ],
+    "center": [
+      -0.0,
+      -0.0369,
+      -0.9735
+    ]
+  },
+  "broken_collider": {
+    "number": 5,
+    "size": [
+      0.26,
+      0.26,
+      0.6336
+    ],
+    "center": [
+      -0.0,
+      0.0281,
+      -0.2675
+    ]
+  }
+}

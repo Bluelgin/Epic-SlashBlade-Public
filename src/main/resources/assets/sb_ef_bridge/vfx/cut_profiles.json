@@ -1,0 +1,5 @@
+{
+  "normal": {"opening_ticks":2.2,"stroke_ticks":4.0,"closure_ticks":6.5,"width":0.077,"body_opacity":0.43,"refraction_pixels":2.4},
+  "just": {"opening_ticks":1.1,"stroke_ticks":2.6,"closure_ticks":4.0,"width":0.050,"body_opacity":0.36,"refraction_pixels":3.2},
+  "super": {"opening_ticks":2.8,"stroke_ticks":4.5,"closure_ticks":8.0,"width":0.086,"body_opacity":0.48,"refraction_pixels":4.8}
+}

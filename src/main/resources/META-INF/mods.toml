@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-or-later (bridge code); see third-party notices"
+
+[[mods]]
+modId="sb_ef_bridge"
+version="${mod_version}"
+displayName="Epic SlashBlade"
+authors="Bluelgin"
+description='''Experimental fusion-mode sword arts, input routing, EF hitboxes, item-state and rendering integration for SlashBlade Resharped and Epic Fight on Forge 1.20.1.'''
+
+[[dependencies.sb_ef_bridge]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sb_ef_bridge]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sb_ef_bridge]]
+modId="slashblade"
+mandatory=true
+versionRange="[1.9.65,2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.sb_ef_bridge]]
+modId="epicfight"
+mandatory=true
+versionRange="[20.14.17,21)"
+ordering="AFTER"
+side="BOTH"

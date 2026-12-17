@@ -1,0 +1,32 @@
+{
+  "selector": {
+    "model": "slashblade:model/named/yasha/yasha.obj"
+  },
+  "priority": 10,
+  "collider": {
+    "number": 5,
+    "size": [
+      0.26,
+      0.26,
+      1.3396
+    ],
+    "center": [
+      -0.0,
+      -0.0705,
+      -0.9735
+    ]
+  },
+  "broken_collider": {
+    "number": 5,
+    "size": [
+      0.26,
+      0.26,
+      0.6336
+    ],
+    "center": [
+      -0.0,
+      0.0243,
+      -0.2675
+    ]
+  }
+}

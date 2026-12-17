@@ -1,0 +1,12 @@
+{
+  "item.sb_ef_bridge.demo_wave": "[DEV] Charged Wave",
+  "item.sb_ef_bridge.demo_mixed": "[DEV] Phantom Blade and Spatial Cut",
+  "key.categories.sb_ef_bridge": "Epic SlashBlade",
+  "key.sb_ef_bridge.branch_modifier": "Sword Branch Modifier (hold)",
+  "skill.sb_ef_bridge.blade_step": "Blade Step",
+  "weapon_category.sb_ef_bridge.slashblade": "SlashBlade",
+  "skill.sb_ef_bridge.slash_art": "Slash Art",
+  "skill.sb_ef_bridge.slash_art.tooltip": "Hold the Epic Fight attack to charge the equipped blade’s Slash Art.",
+  "skill.sb_ef_bridge.blade_momentum": "Blade Momentum",
+  "enum.epicfight.weapon_category.slashblade": "SlashBlade"
+}

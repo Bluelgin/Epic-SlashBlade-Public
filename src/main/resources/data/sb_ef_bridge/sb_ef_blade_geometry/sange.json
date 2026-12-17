@@ -1,0 +1,32 @@
+{
+  "selector": {
+    "model": "slashblade:model/named/sange/sange.obj"
+  },
+  "priority": 10,
+  "collider": {
+    "number": 5,
+    "size": [
+      0.26,
+      0.26,
+      1.3371
+    ],
+    "center": [
+      -0.0,
+      -0.0157,
+      -0.9814
+    ]
+  },
+  "broken_collider": {
+    "number": 5,
+    "size": [
+      0.26,
+      0.26,
+      0.6283
+    ],
+    "center": [
+      -0.0,
+      0.0281,
+      -0.2726
+    ]
+  }
+}

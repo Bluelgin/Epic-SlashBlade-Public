@@ -1,0 +1,11 @@
+{
+  "flow": 2.1,
+  "trail": 0.55,
+  "brightness": 1.2,
+  "edge_sharpness": 1.8,
+  "energy_density": 1.55,
+  "body_thickness": 0.55,
+  "fragmentation": 0.2,
+  "impact_intensity": 0.8,
+  "erosion": 1.5
+}

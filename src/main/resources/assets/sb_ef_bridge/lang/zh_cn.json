@@ -1,0 +1,12 @@
+{
+  "item.sb_ef_bridge.demo_wave": "【开发】蓄势剑气",
+  "item.sb_ef_bridge.demo_mixed": "【开发】幻刃与次元斩",
+  "key.categories.sb_ef_bridge": "史诗拔刀剑",
+  "key.sb_ef_bridge.branch_modifier": "剑术派生键（按住）",
+  "skill.sb_ef_bridge.blade_step": "剑步",
+  "weapon_category.sb_ef_bridge.slashblade": "拔刀剑",
+  "skill.sb_ef_bridge.slash_art": "剑技",
+  "skill.sb_ef_bridge.slash_art.tooltip": "长按史诗战斗的普通攻击键，为当前拔刀剑的剑技蓄力。",
+  "skill.sb_ef_bridge.blade_momentum": "刃势",
+  "enum.epicfight.weapon_category.slashblade": "拔刀剑"
+}

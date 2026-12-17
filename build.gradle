@@ -1,0 +1,68 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'info'
+            // In development the mod is loaded from source sets, not a JAR:
+            // declare the config explicitly so runClient/runServer really test Mixins.
+            args '-mixin.config=sb_ef_bridge.mixins.json'
+            property 'mixin.debug.verbose', 'true'
+            // Dependency mixins ship SRG refmaps; the dev runtime uses official names.
+            property 'mixin.env.remapRefMap', 'true'
+            property 'mixin.env.refMapRemappingFile', file('build/createSrgToMcp/output.srg').absolutePath
+            mods { "sb_ef_bridge" { source sourceSets.main } }
+        }
+        client {}
+        server { args '--nogui' }
+    }
+}
+repositories {
+    mavenCentral()
+    maven { name = 'CurseMaven'; url = 'https://cursemaven.com'
+        content { includeGroup 'curse.maven' } }
+}
+// Use Forge Jar-in-Jar negotiation instead of shading a private copy into
+// the mod's module. Match Contract-Blade's supported MixinExtras range.
+jarJar.enable()
+dependencies {
+    compileOnly 'io.github.llamalad7:mixinextras-common:0.5.3'
+    runtimeOnly 'io.github.llamalad7:mixinextras-forge:0.5.3'
+    jarJar('io.github.llamalad7:mixinextras-forge:0.5.3') { jarJar.ranged(it, '[0.5.3,0.6)') }
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    implementation fg.deobf("curse.maven:slashblade-resharped-1022428:${slashblade_file}")
+    implementation fg.deobf("curse.maven:epic-fight-mod-405076:${epicfight_file}")
+}
+processResources {
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/mods.toml') { expand mod_version: mod_version }
+}
+tasks.named('jar', Jar).configure {
+    archiveClassifier = 'thin'
+    manifest {
+        attributes(['MixinConfigs': 'sb_ef_bridge.mixins.json'])
+    }
+    from('LICENSE') { rename { 'LICENSE_sb_ef_bridge' } }
+    from('THIRD_PARTY_ASSETS.md') { into 'META-INF/sb_ef_bridge' }
+    from('LICENSES') { into 'META-INF/sb_ef_bridge/licenses' }
+    finalizedBy 'reobfJar'
+}
+
+tasks.named('jarJar').configure {
+    archiveClassifier = ''
+    finalizedBy 'reobfJarJar'
+}
+tasks.named('build').configure { dependsOn tasks.named('jarJar') }
